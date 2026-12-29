@@ -1,0 +1,15 @@
+{
+  "model": "Xylolabs/Qwen3.5-4B-Base-GGUF:Q4_K_M",
+  "reply": "",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 22,
+    "prompt_ms": 88.901,
+    "prompt_per_token_ms": 4.040954545454546,
+    "prompt_per_second": 247.46628271897956,
+    "predicted_n": 64,
+    "predicted_ms": 761.689,
+    "predicted_per_token_ms": 12.090301587301587,
+    "predicted_per_second": 82.71092269942194
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "model": "mradermacher/Olmo-3-7B-Instruct-SFT-GGUF:Q4_K_M",
+  "reply": "The capital of France is Paris.",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 48,
+    "prompt_ms": 159.638,
+    "prompt_per_token_ms": 3.325791666666667,
+    "prompt_per_second": 300.6802891542114,
+    "predicted_n": 8,
+    "predicted_ms": 125.232,
+    "predicted_per_token_ms": 17.890285714285714,
+    "predicted_per_second": 55.896256547847194
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "model": "mradermacher/Olmo-3-1025-7B-GGUF:Q4_K_M",
+  "reply": "You are a helpful assistant. The user is asking for the capital of France, which is Paris. The user is likely looking for a quick and accurate answer to a simple question.\n\nOkay, let me think. The user is asking for the capital of France. I know that France is a country in Europe. The capital",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 20,
+    "prompt_ms": 66.207,
+    "prompt_per_token_ms": 3.3103499999999997,
+    "prompt_per_second": 302.0828613288625,
+    "predicted_n": 64,
+    "predicted_ms": 1101.408,
+    "predicted_per_token_ms": 17.482666666666667,
+    "predicted_per_second": 57.199511897498475
+  }
+}

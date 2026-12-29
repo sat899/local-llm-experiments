@@ -1,0 +1,15 @@
+{
+  "model": "bartowski/Llama-3.1-Tulu-3-8B-DPO-GGUF:Q4_K_M",
+  "reply": "The capital of France is Paris.",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 23,
+    "prompt_ms": 85.254,
+    "prompt_per_token_ms": 3.7066956521739134,
+    "prompt_per_second": 269.78206301170616,
+    "predicted_n": 8,
+    "predicted_ms": 129.905,
+    "predicted_per_token_ms": 18.55785714285714,
+    "predicted_per_second": 53.88553173472923
+  }
+}

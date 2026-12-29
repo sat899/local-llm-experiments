@@ -1,0 +1,15 @@
+{
+  "model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB:Q4_K_M",
+  "reply": "The capital of France is Paris.",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 28,
+    "prompt_ms": 74.913,
+    "prompt_per_token_ms": 2.6754642857142854,
+    "prompt_per_second": 373.7669029407446,
+    "predicted_n": 8,
+    "predicted_ms": 112.39,
+    "predicted_per_token_ms": 16.055714285714284,
+    "predicted_per_second": 62.28312127413471
+  }
+}

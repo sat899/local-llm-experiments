@@ -1,0 +1,15 @@
+{
+  "model": "ggml-org/gemma-4-e4b-it-GGUF:Q4_0",
+  "reply": "The capital of France is Paris.",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 28,
+    "prompt_ms": 59.649,
+    "prompt_per_token_ms": 2.1303214285714285,
+    "prompt_per_second": 469.41273114385825,
+    "predicted_n": 8,
+    "predicted_ms": 109.39,
+    "predicted_per_token_ms": 15.627142857142857,
+    "predicted_per_second": 63.99122406070025
+  }
+}
